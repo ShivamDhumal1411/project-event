@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer List</title>
+</head>
+<body>
+    <h2>All Customers</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Name</th>
+            <th>Mobile</th>
+            <th>Bill Amount</th>
+            <th>View Details</th>
+        </tr>
+
+        {% for c in customers %}
+        <tr>
+            <td>{{ c.name }}</td>
+            <td>{{ c.mobile_number }}</td>
+            <td>{{ c.bill_amount }}</td>
+            <td>
+                <a href=>View</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
